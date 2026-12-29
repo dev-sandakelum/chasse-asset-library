@@ -1,0 +1,10 @@
+.local
+.env*
+.vercel
+.next
+node_modules
+*.tsbuildinfo
+tests
+scripts
+supabase
+README.md
